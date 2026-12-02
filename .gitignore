@@ -1,0 +1,23 @@
+build*/
+cmake-build-*/
+.cache/
+.DS_Store
+*.xcodeproj/
+.idea/
+.vscode/
+compile_commands.json
+build*.log
+
+# Eventide's data (module database, factory sigfiles and programs, help text) is not
+# redistributed: it is read from your own unit into a data folder outside the repository.
+tests/fixtures/sigdbase_0c.syx
+tests/fixtures/sigfile_*.syx
+tests/fixtures/program_dump_*.syx
+*.sig
+!tests/fixtures/handmade/*.sig
+*.sbs
+sigdbase*.txt
+sigdbase*.json
+*Vsigfile*
+rack.log
+__pycache__/
